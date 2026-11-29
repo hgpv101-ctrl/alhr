@@ -1,0 +1,16 @@
+name: hz_owner
+description: hz_owner
+publish_to: none
+version: 1.0.1+2
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  crypto: ^3.0.5
+  cryptography: ^2.7.0
+  path_provider: ^2.1.4
+  share_plus: ^10.0.2
+  file_picker: ^8.1.2
+flutter:
+  uses-material-design: true

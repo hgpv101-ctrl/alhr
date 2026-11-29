@@ -1,0 +1,27 @@
+workflows:
+  owner-apk:
+    name: 1 - Owner APK
+    working_directory: owner_app
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      flutter: stable
+      java: 17
+    scripts:
+      - name: Build APK
+        script: bash ../tool/build.sh hz_owner "تراخيص المالك"
+    artifacts:
+      - build/**/outputs/flutter-apk/*.apk
+  licenses-apk:
+    name: 2 - Licenses APK
+    working_directory: licenses_app
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      flutter: stable
+      java: 17
+    scripts:
+      - name: Build APK
+        script: bash ../tool/build.sh hz_licenses "التراخيص"
+    artifacts:
+      - build/**/outputs/flutter-apk/*.apk
